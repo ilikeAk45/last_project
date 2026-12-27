@@ -1,0 +1,4 @@
+0 daerah kebanjiran
+1 daerah kekeringan 
+2 energi fosil
+3 energi terbarukan
